@@ -34,9 +34,6 @@
       # /mnt, because MO2 and the prefix are addressed by that path.
       fnvCompatData = "${home}/Games/SteamLibrary/steamapps/compatdata/22380";
       mo2Dir        = "${fnvCompatData}/pfx/drive_c/Modding/MO2";
-
-      heldKeyDelay      = 150;
-      keyRepeatInterval = 25;
     in {
       homeConfigurations.${username} = home-manager.lib.homeManagerConfiguration {
         pkgs = import nixpkgs {
@@ -160,12 +157,6 @@
 
             # Must match the desktopManager in ~/.config/nixos.
             desktop.environment = "gnome";
-
-            # Desktops default to about 500 ms before a held key repeats.
-            desktop.keyboard = {
-              repeatDelay    = heldKeyDelay;
-              repeatInterval = keyRepeatInterval;
-            };
 
             # GE-Proton9-27 alongside it, for Fallout: New Vegas. See
             # overlays/proton-ge9.nix for why an older base is wanted.
