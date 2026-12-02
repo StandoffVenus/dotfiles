@@ -1,0 +1,10 @@
+[package]
+name = "tessera"
+version = "0.1.0"
+edition = "2024"
+description = "Local-first block notes and databases"
+
+[dependencies]
+tessera-core = { path = ".." }
+eframe = "0.38"
+png = "0.18.1"
